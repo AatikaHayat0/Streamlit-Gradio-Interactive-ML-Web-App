@@ -1,0 +1,38 @@
+{
+  "model_type": "DecisionTreeClassifier",
+  "hyperparameters": {
+    "max_depth": 4,
+    "random_state": 42
+  },
+  "features": [
+    "pclass",
+    "sex",
+    "age",
+    "fare"
+  ],
+  "target": "survived",
+  "dataset_rows": 714,
+  "train_rows": 571,
+  "test_rows": 143,
+  "historical_survival_rate": 0.4454,
+  "baseline_accuracy": 0.5524,
+  "train_accuracy": 0.8231,
+  "test_accuracy": 0.7483,
+  "test_mse": 0.1656,
+  "confusion_matrix": [
+    [
+      60,
+      19
+    ],
+    [
+      17,
+      47
+    ]
+  ],
+  "feature_importances": {
+    "pclass": 0.1999,
+    "sex": 0.6329,
+    "age": 0.0911,
+    "fare": 0.0761
+  }
+}
